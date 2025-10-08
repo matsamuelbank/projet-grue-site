@@ -3,8 +3,7 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 
-// ici je crée la navigation principale du site
-// mise en place de la navigation fes différentes sections
+// navbar avec mise en place de la navigation fes différentes sections
 export default function Navigation() {
   const pathname = usePathname()
 
@@ -13,7 +12,7 @@ export default function Navigation() {
     { href: '/blog', label: 'Blog' },
     { href: '/a-propos', label: 'À propos de la grue' },
     { href: '/equipe', label: 'Équipe & rôles' },
-    { href: '/donnees', label: 'Données & mesures' },
+    { href: '/donnees-et-mesures', label: 'Données & mesures' },
   ]
 
   return (
@@ -24,7 +23,7 @@ export default function Navigation() {
             {/* nom du projet */}
             <Link href="/" className="flex-shrink-0 flex items-center">
               <h1 className="text-xl font-bold text-black">
-                🏗️ projet grue
+                Projet Séminaire d'Intégration
               </h1>
             </Link>
           </div>
@@ -44,15 +43,6 @@ export default function Navigation() {
                 {item.label}
               </Link>
             ))}
-          </div>
-
-          {/* menu mobile */}
-          <div className="md:hidden flex items-center">
-            <button className="text-black hover:text-yellow-600">
-              <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
-              </svg>
-            </button>
           </div>
         </div>
       </div>
