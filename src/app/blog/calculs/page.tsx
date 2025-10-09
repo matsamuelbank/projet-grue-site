@@ -31,7 +31,7 @@ export default function CalculsPage() {
               Calculs de résistance et stabilité
             </h1>
             <p className="text-xl text-gray-600">
-              Calculs techniques pour assurer la sécurité et l'efficacité
+              Calculs techniques pour assurer la sécurité et l&apos;efficacité
             </p>
           </header>
           

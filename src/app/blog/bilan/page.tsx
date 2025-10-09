@@ -31,7 +31,7 @@ export default function BilanPage() {
               Bilan du projet
             </h1>
             <p className="text-xl text-gray-600">
-              Retour d'expérience et conclusions du projet
+              Retour d&apos;expérience et conclusions du projet
             </p>
           </header>
           
@@ -44,7 +44,7 @@ export default function BilanPage() {
             <h2 className="text-2xl font-semibold text-gray-900 mb-4">Article en cours de rédaction</h2>
             <p className="text-gray-600 max-w-md mx-auto">
               Cet article de bilan du projet sera bientôt disponible. 
-              Il présentera le retour d'expérience et les conclusions tirées du projet.
+              Il présentera le retour d&apos;expérience et les conclusions tirées du projet.
             </p>
           </div>
         </article>

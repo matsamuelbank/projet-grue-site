@@ -59,10 +59,10 @@ export default function BlogPage() {
         {/* en-tête de la page */}
         <div className="text-center mb-16">
           <h1 className="text-4xl font-bold text-gray-900 mb-4">
-            Blog du Projet Séminaire d'Intégration
+            Blog du Projet Séminaire d&apos;Intégration
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Suivez l'avancement de notre projet.
+            Suivez l&apos;avancement de notre projet.
           </p>
         </div>
 
@@ -92,7 +92,7 @@ export default function BlogPage() {
                   href={`/blog/${article.id}`}
                   className="inline-flex items-center bg-black text-white hover:text-yellow-400 font-medium px-4 py-2 rounded mt-auto"
                 >
-                  Lire l'article
+                  Lire l&apos;article
                   <svg className="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                   </svg>
