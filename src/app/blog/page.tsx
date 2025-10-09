@@ -17,7 +17,7 @@ export default function BlogPage() {
       excerpt: 'Étude de la conception et des plans de notre grue.',
       date: 'Vendredi 10 octobre 2025',
       category: 'Conception',
-      available: false
+      available: true
     },
     {
       id: 'calculs',
@@ -25,7 +25,7 @@ export default function BlogPage() {
       excerpt: 'Calculs techniques pour assurer la sécurité et l\'efficacité.',
       date: 'Vendredi 10 octobre 2025',
       category: 'Calculs',
-      available: false
+      available: true
     },
     {
       id: 'assemblage',
@@ -33,7 +33,7 @@ export default function BlogPage() {
       excerpt: 'Étapes de montage et assemblage de la grue.',
       date: 'Vendredi 10 octobre 2025',
       category: 'Assemblage',
-      available: false
+      available: true
     },
     {
       id: 'tests',
@@ -41,7 +41,7 @@ export default function BlogPage() {
       excerpt: 'Tests de fonctionnement et validation des performances.',
       date: 'Vendredi 10 octobre 2025',
       category: 'Tests',
-      available: false
+      available: true
     },
     {
       id: 'bilan',
@@ -49,7 +49,7 @@ export default function BlogPage() {
       excerpt: 'Retour d\'expérience et conclusions du projet.',
       date: 'Vendredi 10 octobre 2025',
       category: 'Bilan',
-      available: false
+      available: true
     }
   ];
 

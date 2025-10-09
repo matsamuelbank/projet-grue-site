@@ -34,7 +34,7 @@ export default function RootLayout({
         <footer className="bg-black text-white py-8 mt-16">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <p> <Image alt="Logo du CESI" src={LogoOneCESI} width={100} height={50} /> </p>
-            <p> &copy; {new Date().getFullYear()} Projet Grue groupe 1- Tous droits réservés</p>
+            <p> &copy; {new Date().getFullYear()} CESI - Séminaire d'Intégration FISA ETU A3 - Projet Grue groupe 1 Tous droits réservés</p>
           </div>
         </footer>
       </body>
