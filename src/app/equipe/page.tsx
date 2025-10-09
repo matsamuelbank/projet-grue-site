@@ -1,40 +1,40 @@
 export default function EquipePage() {
-  // tableau contenant des objets membre
+  // tableau contenant des objets membre de l'équipe
   const teamMembers = [
     {
       id: 1,
       name: "ABI CHAKRA JEAN-MARIO",
       role: "Role",
       description: "description role",
-      photo: "inconnu.png"
+      photo: "ABI-CHAKRA-JEAN-MARIO.png"
     },
     {
       id: 2,
       name: "KHADRAOUI ADIB",
       role: "Role",
       description: "description role",
-      photo: "inconnu.png"
+      photo: "KHADRAOUI-ADIB.png"
     },
     {
       id: 3,
       name: "LEBLOND CHARLOTTE",
       role: "Role",
       description: "description role",
-      photo: "inconnu.png"
+      photo: "LEBLOND-CHARLOTTE.png"
     },
     {
       id: 4,
       name: "BANKOUEZI SAMUEL",
       role: "Role",
       description: "description role",
-      photo: "inconnu.png"
+      photo: "img-inconnu.jpg"
     },
     {
       id: 5,
       name: "MOHAMED MOKRANE ",
       role: "Role",
       description: "description role",
-      photo: "inconnu.png"
+      photo: "Mohamed-Mokrane.png"
     }
   ]
 

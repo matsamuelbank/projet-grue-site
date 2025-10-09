@@ -11,8 +11,8 @@ export default function Navigation() {
     { href: '/', label: 'Accueil' },
     { href: '/blog', label: 'Blog' },
     { href: '/a-propos', label: 'À propos de la grue' },
-    { href: '/equipe', label: 'Équipe & rôles' },
-    { href: '/donnees-et-mesures', label: 'Données & mesures' },
+    { href: '/equipe', label: 'Équipe et rôles' },
+    { href: '/donnees-et-mesures', label: 'Données et mesures' },
   ]
 
   return (

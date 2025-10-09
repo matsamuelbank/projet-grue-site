@@ -15,7 +15,7 @@ export default function AProposPage() {
        
         <div className="bg-white rounded-lg shadow-lg p-8 text-center">
           <p className="text-gray-500 text-lg">
-            contenu à venir...
+            contenu Vendredi 10 octobre 2025...
           </p>
         </div>
       </div>

@@ -15,7 +15,7 @@ export default function DonneesEtMesuresPage() {
         {/* contenu vide pour l'instant */}
         <div className="bg-white rounded-lg shadow-lg p-8 text-center">
           <p className="text-gray-500 text-lg">
-            données techniques à venir...
+            données techniques Vendredi 10 octobre 2025...
           </p>
         </div>
       </div>
