@@ -51,28 +51,28 @@ export default function MateriauxPage() {
                 <div className="flex items-center p-4 bg-white rounded-lg shadow-sm">
                   <div>
                     <h3 className="font-semibold text-gray-900">Corde</h3>
-                    <p className="text-gray-600">6 mètres de longueur</p>
+                    <p className="text-gray-600">Une corde nylon de 6 m (type Paracord)</p>
                   </div>
                 </div>
                 
                 <div className="flex items-center p-4 bg-white rounded-lg shadow-sm">
                   <div>
                     <h3 className="font-semibold text-gray-900">Pics</h3>
-                    <p className="text-gray-600">20 unités disponibles</p>
+                    <p className="text-gray-600">20 pics à brochette</p>
                   </div>
                 </div>
                 
                 <div className="flex items-center p-4 bg-white rounded-lg shadow-sm">
                   <div>
                     <h3 className="font-semibold text-gray-900">Poulies</h3>
-                    <p className="text-gray-600">5 unités pour le système de levage</p>
+                    <p className="text-gray-600">5 poulies de 15 mm de diamètre</p>
                   </div>
                 </div>
                 
                 <div className="flex items-center p-4 bg-white rounded-lg shadow-sm">
                   <div>
-                    <h3 className="font-semibold text-gray-900">Cartons plats</h3>
-                    <p className="text-gray-600">2 unités pour la base ou les supports</p>
+                    <h3 className="font-semibold text-gray-900">Cartons</h3>
+                    <p className="text-gray-600">2 feuilles carton pour la structure</p>
                   </div>
                 </div>
               </div>
@@ -98,7 +98,6 @@ export default function MateriauxPage() {
               <div className="border-l-4 border-black pl-6">
                 <h3 className="font-semibold text-gray-900 mb-2">20 pics</h3>
                 <p className="text-gray-700">
-                    
                 </p>
               </div>
               
@@ -111,7 +110,7 @@ export default function MateriauxPage() {
               </div>
               
               <div className="border-l-4 border-black pl-6">
-                <h3 className="font-semibold text-gray-900 mb-2">2 cartons plats</h3>
+                <h3 className="font-semibold text-gray-900 mb-2">2 cartons</h3>
                 <p className="text-gray-700">
                   Les deux cartons sont utilisés pour construire la grue.
                 </p>

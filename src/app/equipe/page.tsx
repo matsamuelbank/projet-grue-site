@@ -20,8 +20,8 @@ export default function EquipePage() {
     {
       id: 3,
       name: "LEBLOND CHARLOTTE",
-      role: "Role",
-      description: "description role",
+      role: "Role : Gestionaire et développeur du site",
+      description: "Mise en place de la gestion du temps et des ressource et développement du site",
       photo: "LEBLOND-CHARLOTTE.png"
     },
     {
