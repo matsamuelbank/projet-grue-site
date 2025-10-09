@@ -6,11 +6,11 @@ export default function Home() {
       <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start max-w-4xl">
         <div className="text-center sm:text-left">
           <h1 className="text-4xl font-bold mb-6 text-black">
-            Projet Grue - Séminaire d'Intégration
+            Projet Grue - Séminaire d&apos;Intégration
           </h1>
           <p className="text-lg text-black mb-8 leading-relaxed">
-            Dans le cadre du séminaire d'intégration FISA ETU A3, nous concevons un engin de levage
-            fonctionnant à l'énergie humaine. L'objectif est de créer une solution écologique capable
+            Dans le cadre du séminaire d&apos;intégration FISA ETU A3, nous concevons un engin de levage
+            fonctionnant à l&apos;énergie humaine. L&apos;objectif est de créer une solution écologique capable
             de lever 300 kg à 4 mètres de hauteur, répondant aux enjeux environnementaux actuels.
           </p>
         </div>
