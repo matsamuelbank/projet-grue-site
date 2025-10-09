@@ -37,7 +37,7 @@ export default function MateriauxPage() {
           
           <div className="prose max-w-none">
             <p className="text-lg text-gray-700 mb-6">
-              Dans le cadre de notre projet de construction d'une grue, nous avons fait l'inventaire 
+              Dans le cadre de notre projet de construction d&apos;une grue, nous avons fait l&apos;inventaire 
               du matériel mis à notre disposition. Cette étape est cruciale pour la conception et 
               la planification de notre structure.
             </p>
@@ -105,7 +105,7 @@ export default function MateriauxPage() {
               <div className="border-l-4 border-yellow-400 pl-6">
                 <h3 className="font-semibold text-gray-900 mb-2">5 poulies</h3>
                 <p className="text-gray-700">
-                  Ici, nos 5 poulies nous permettront de créer un système de démultiplication efficace pour réduire l'effort 
+                  Ici, nos 5 poulies nous permettront de créer un système de démultiplication efficace pour réduire l&apos;effort 
                   de levage.
                 </p>
               </div>

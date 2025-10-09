@@ -1,3 +1,5 @@
+import Image from 'next/image';
+
 export default function EquipePage() {
   // tableau contenant des objets membre de l'équipe
   const teamMembers = [
@@ -44,7 +46,7 @@ export default function EquipePage() {
         {/* en-tête de la page */}
         <div className="text-center mb-16">
           <h1 className="text-4xl font-bold text-gray-900 mb-4">
-            Notre équipe pour le projet du séminaire d'intégration
+            Notre équipe pour le projet du séminaire d&apos;intégration
           </h1>
         </div>
 
@@ -54,9 +56,11 @@ export default function EquipePage() {
             <div key={member.id} className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
               {/* image */}
               <div className="aspect-square overflow-hidden">
-                <img
-                  src={member.photo}
+                <Image
+                  src={`/${member.photo}`}
                   alt={`photo de ${member.name}`}
+                  width={400}
+                  height={400}
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
                 />
               </div>

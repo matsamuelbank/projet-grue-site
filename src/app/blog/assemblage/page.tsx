@@ -43,7 +43,7 @@ export default function AssemblagePage() {
             </div>
             <h2 className="text-2xl font-semibold text-gray-900 mb-4">Article en cours de rédaction</h2>
             <p className="text-gray-600 max-w-md mx-auto">
-              Cet article sur l'assemblage de la structure sera bientôt disponible. 
+              Cet article sur l&apos;assemblage de la structure sera bientôt disponible. 
               Il détaillera toutes les étapes de montage de la grue.
             </p>
           </div>
