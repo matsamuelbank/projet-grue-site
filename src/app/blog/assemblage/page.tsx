@@ -203,8 +203,8 @@ export default function AssemblagePage() {
             
             <div className="flex justify-center mb-8">
               <Image
-                src="/portique-3d-grue.png"
-                alt="Maquette 3D de Gaïa assemblée"
+                src="/gaia-termine.png"
+                alt="Gaïa assemblée"
                 width={500}
                 height={400}
                 className="rounded-lg shadow-lg"

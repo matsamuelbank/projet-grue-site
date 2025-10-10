@@ -46,7 +46,7 @@ export default function EquipePage() {
         {/* en-tête de la page */}
         <div className="text-center mb-16">
           <h1 className="text-4xl font-bold text-gray-900 mb-4">
-            Notre équipe pour le projet du séminaire d&apos;intégration
+            Notre équipe pour le projet Gaïa
           </h1>
         </div>
 

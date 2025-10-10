@@ -24,22 +24,22 @@ export default function MateriauxPage() {
                 Matériaux
               </span>
               <span className="text-gray-500 text-sm">
-                Publié le Vendredi 10 octobre 2025
+                Publié le mercredi 08 octobre 2025
               </span>
             </div>
             <h1 className="text-4xl font-bold text-gray-900 mb-4">
-              Matériaux à disposition pour la construction de la grue
+              Matériaux à disposition pour la construction de Gaïa
             </h1>
             <p className="text-xl text-gray-600 text-justify">
-              Inventaire et analyse du matériel disponible pour notre projet de construction
+              Inventaire et analyse du matériel disponible pour la construction de notre grue Gaïa
             </p>
           </header>
           
           <div className="prose max-w-none">
             <p className="text-lg text-gray-700 mb-6 text-justify">
-              Dans le cadre de notre projet de construction d&apos;une grue, nous avons fait l&apos;inventaire 
-              du matériel mis à notre disposition. Cette étape est cruciale pour la conception et 
-              la planification de notre structure.
+              Dans le cadre de notre projet de construction de Gaïa, nous avons fait l&apos;inventaire
+              du matériel mis à notre disposition. Cette étape est cruciale pour la conception et
+              la planification de notre grue à énergie humaine.
             </p>
             
             <h2 className="text-2xl font-semibold text-gray-900 mb-6">
@@ -83,8 +83,8 @@ export default function MateriauxPage() {
             </h2>
             
             <p className="text-gray-700 mb-6 text-justify">
-              Ces matériaux nous offrent plusieurs possibilités pour la conception de notre grue. 
-              Chaque élément a un rôle spécifique dans la structure finale :
+              Ces matériaux nous offrent plusieurs possibilités pour la conception de Gaïa.
+              Chaque élément a un rôle spécifique dans la structure finale de notre grue :
             </p>
             
             <div className="space-y-6 mb-8">
@@ -112,7 +112,7 @@ export default function MateriauxPage() {
               <div className="border-l-4 border-black pl-6">
                 <h3 className="font-semibold text-gray-900 mb-2">2 cartons</h3>
                 <p className="text-gray-700 text-justify">
-                  Les deux cartons sont utilisés pour construire la grue.
+                  Les deux cartons sont utilisés pour construire la structure de Gaïa.
                 </p>
               </div>
             </div>
