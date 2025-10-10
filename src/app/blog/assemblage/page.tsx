@@ -178,7 +178,7 @@ export default function AssemblagePage() {
               </div>
               
               <div className="border-l-4 border-yellow-400 pl-6">
-                <h3 className="font-semibold text-gray-900 mb-2">Érection du portique</h3>
+                <h3 className="font-semibold text-gray-900 mb-2">Pieds du portique</h3>
                 <p className="text-gray-700 text-justify">
                   Les montants verticaux sont assemblés par encastrement, sans colle ni visserie. Cette technique ancestrale garantit une structure démontable tout en conservant une rigidité suffisante pour les charges prévues.
                 </p>
