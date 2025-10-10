@@ -16,114 +16,173 @@ export default function DonneesEtMesuresPage() {
         <div className="bg-white rounded-lg shadow-lg p-8">
           <div className="prose prose-lg max-w-none">
             
-            {/* Calculs de la maquette */}
+            {/* Hypothèses de calculs */}
             <section className="mb-8">
-              <h2 className="text-2xl font-bold text-gray-900 mb-6">Calculs de la maquette</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-6">Hypothèses de calculs</h2>
               
-              <div className="bg-gray-50 p-6 rounded-lg mb-6">
-                <h3 className="text-lg font-semibold text-gray-900 mb-4">Masses à supporter</h3>
-                <div className="space-y-2">
-                  <p className="text-gray-700">Masse à supporter : <span className="font-medium">340g</span></p>
-                  <p className="text-gray-700">Masse des poulies : <span className="font-medium">44,5 . 5 = 222,5 g</span></p>
-                  <p className="text-gray-700">Total de la masse : <span className="font-medium">340 + 222,5 = 562,5 g</span></p>
-                  <p className="text-gray-700 font-medium">P = m.g = 0,5625 . 9,81 = <span className="text-gray-900 font-bold">5,52 N</span></p>
-                </div>
+              <div className="bg-white border border-gray-200 rounded-lg overflow-hidden">
+                <table className="w-full">
+                  <thead className="bg-gray-50">
+                    <tr>
+                      <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Paramètre</th>
+                      <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Valeur</th>
+                      <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Unité</th>
+                    </tr>
+                  </thead>
+                  <tbody className="bg-white divide-y divide-gray-200">
+                    <tr>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">Accélération gravitationnelle (g)</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">9,81</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">m/s²</td>
+                    </tr>
+                    <tr className="bg-gray-50">
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">Hauteur de levage (maquette 1:10)</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">0,4</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">m</td>
+                    </tr>
+                    <tr>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">Déplacement (maquette)</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">0,3</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">m</td>
+                    </tr>
+                    <tr className="bg-gray-50">
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">Masse à supporter</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">340</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">g</td>
+                    </tr>
+                    <tr className="bg-gray-50">
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">Masse des poulies (44,5 x 5)</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">222,5</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">g</td>
+                    </tr>
+                    <tr>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">Total de la masse</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">562,5</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">g</td>
+                    </tr>
+                    <tr className="bg-gray-50">
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">Coefficient de frottement (μr)</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">0,02</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">-</td>
+                    </tr>
+                    <tr>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">Nombre de roues</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">8</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">-</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
             </section>
 
-            {/* Mât vertical */}
+            {/* Calculs de forces */}
             <section className="mb-8">
-              <h2 className="text-2xl font-bold text-gray-900 mb-6">Mât vertical : calcul de flambement</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-6">Résultats des calculs</h2>
               
-              <div className="bg-gray-50 p-6 rounded-lg">
-                <p className="text-gray-700 mb-4">Section creuse de <span className="font-medium">7*7cm</span></p>
-                
-                <div className="space-y-4">
-                  <div>
-                    <h4 className="font-semibold text-gray-900 mb-2">Moment d&apos;inertie :</h4>
-                    <p className="text-gray-700">Ι = (B⁴ - b⁴) / 12</p>
-                    <p className="text-gray-700">Avec :</p>
-                    <ul className="list-disc ml-6 text-gray-700">
-                      <li>B = 0.07 m</li>
-                      <li>b = 0.07-(2*0.004) = 0.06 m</li>
-                    </ul>
-                    <p className="text-gray-700">Ι = (0.07⁴ - 0.06⁴) / 12</p>
-                    <p className="text-gray-700 font-medium">Ι = 9.2 . 10⁻⁸ m⁴</p>
-                  </div>
-
-                  <div>
-                    <h4 className="font-semibold text-gray-900 mb-2">Charge critique d&apos;Euler :</h4>
-                    <p className="text-gray-700">Fcr = π²ΕΙ / (KL)²</p>
-                    <p className="text-gray-700">Avec :</p>
-                    <ul className="list-disc ml-6 text-gray-700">
-                      <li>E = 300 MPa module d&apos;élasticité du carton</li>
-                      <li>K = 0.7 (configuration articulée-encastré)</li>
-                      <li>L = 0.8m</li>
-                    </ul>
-                    <p className="text-gray-700">Fcr = π² . 3.10⁸ . 9,2.10⁻⁸ / (0,7 . 0,8)²</p>
-                    <p className="text-gray-900 font-bold text-lg">Fcr = 38,5 N</p>
-                    <p className="text-sm text-gray-600 mt-2">La charge critique est supérieure à la charge de 5,52 N le poteau va donc supporter la charge imposée.</p>
-                  </div>
-                </div>
+              <div className="bg-white border border-gray-200 rounded-lg overflow-hidden mb-6">
+                <table className="w-full">
+                  <thead className="bg-gray-50">
+                    <tr>
+                      <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Calcul</th>
+                      <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Formule</th>
+                      <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Résultat</th>
+                    </tr>
+                  </thead>
+                  <tbody className="bg-white divide-y divide-gray-200">
+                    <tr>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">Poids de la charge</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">P = m.g = 0,5625 x 9,81</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm font-bold text-gray-900">5,52 N</td>
+                    </tr>
+                    <tr className="bg-gray-50">
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">Tension poulie</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Tpoulie = 5,52 / 5</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm font-bold text-gray-900">1,104 N</td>
+                    </tr>
+                    <tr>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">Masse à soulever</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">mact = 1,104 / 9,81</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm font-bold text-gray-900">0,112 kg</td>
+                    </tr>
+                    <tr className="bg-gray-50">
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">Force totale</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Ftotale = 0,6625 x 9,81</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm font-bold text-gray-900">6,5 N</td>
+                    </tr>
+                    <tr>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">Force par roue</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">6,5 / 8</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm font-bold text-gray-900">0,8 N</td>
+                    </tr>
+                    <tr className="bg-gray-50">
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">Charge par roue</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">0,6625 / 8</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm font-bold text-gray-900">0,08 kg</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
             </section>
 
-            {/* Mât horizontal */}
+            {/* Calculs structurels */}
             <section className="mb-8">
-              <h2 className="text-2xl font-bold text-gray-900 mb-6">Mât horizontal</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-6">Calculs structurels</h2>
               
-              <div className="bg-gray-50 p-6 rounded-lg">
-                <p className="text-gray-700 mb-4">Section en U inversé de <span className="font-medium">7*7cm</span></p>
-                
-                <div className="space-y-4">
-                  <div>
-                    <h4 className="font-semibold text-gray-900 mb-2">Moment de flexion :</h4>
-                    <p className="text-gray-700">M = F . L / 8</p>
-                    <p className="text-gray-700">M = 5,52 . 0,532 / 8</p>
-                    <p className="text-gray-700 font-medium">M = 0,367 N.m</p>
-                  </div>
-
-                  <div>
-                    <h4 className="font-semibold text-gray-900 mb-2">Moment d&apos;inertie :</h4>
-                    <p className="text-gray-700 mb-2">On calcule la somme des moments :</p>
-                    
-                    <div className="ml-4 space-y-3">
-                      <div>
-                        <p className="font-medium text-gray-700">1 semelle supérieure hauteur de 4 cm et largeur de 7cm</p>
-                        <p className="text-gray-700">Isemelle = bh³ / 12</p>
-                        <p className="text-gray-700">Isemelle = 0,07.0,004³ / 12</p>
-                        <p className="text-gray-700">Isemelle = 3,73.10⁻¹¹ m⁴</p>
-                      </div>
-
-                      <div>
-                        <p className="font-medium text-gray-700">2 ailes verticales de hauteur de 7 cm et largeur de 4 cm</p>
-                        <p className="text-gray-700">Iailes = 2.[h.b³/12 + A.d²]</p>
-                        <p className="text-gray-700">Avec :</p>
-                        <ul className="list-disc ml-6 text-gray-700">
-                          <li>A = 0,004*0,07 = 2,8.10⁻⁴</li>
-                          <li>d = 0.035 (distance entre centre de l&apos;aile et axe neutre)</li>
-                        </ul>
-                        <p className="text-gray-700">Iailes = 2.[0,07.0,004³/12 + 2,8.10⁻⁴.0,035²]</p>
-                        <p className="text-gray-700">Iailes = 6,87.10⁻⁷</p>
-                      </div>
-
-                      <div>
-                        <p className="text-gray-700">Itotal = Isemelle + Iailes</p>
-                        <p className="text-gray-700">Itotal = 3,73.10⁻¹¹ + 6,87.10⁻⁷</p>
-                        <p className="text-gray-700 font-medium">Itotal ≈ 6,87.10⁻⁷</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div>
-                    <h4 className="font-semibold text-gray-900 mb-2">Contrainte de flexion :</h4>
-                    <p className="text-gray-700">σ = M . C / I</p>
-                    <p className="text-gray-700">Avec : C = 0,035mm</p>
-                    <p className="text-gray-700">σ = 0,367 . 0,035 / 6,87.10⁻⁷</p>
-                    <p className="text-gray-900 font-bold text-lg">σ = 18,7 kPa</p>
-                    <p className="text-sm text-gray-600 mt-2">Très faible contrainte : la poutre en U inversé est très résistante à la flexion dans cette configuration</p>
-                  </div>
-                </div>
+              <div className="bg-white border border-gray-200 rounded-lg overflow-hidden mb-6">
+                <table className="w-full">
+                  <thead className="bg-gray-50">
+                    <tr>
+                      <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Élément</th>
+                      <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Paramètre</th>
+                      <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Valeur</th>
+                      <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Unité</th>
+                    </tr>
+                  </thead>
+                  <tbody className="bg-white divide-y divide-gray-200">
+                    <tr>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900" rowSpan={4}>Mât vertical<br/><span className="text-xs text-gray-500">(Section creuse 7x7cm)</span></td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">B (dimension extérieure)</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">0,07</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">m</td>
+                    </tr>
+                    <tr className="bg-gray-50">
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">b (dimension intérieure)</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">0,06</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">m</td>
+                    </tr>
+                    <tr>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">Moment d&apos;inertie (I)</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm font-bold text-gray-900">9,2 . 10⁻⁸</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">m⁴</td>
+                    </tr>
+                    <tr className="bg-gray-50">
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">Charge critique (Fcr)</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm font-bold text-yellow-600">38,5</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">N</td>
+                    </tr>
+                    <tr>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900" rowSpan={4}>Mât horizontal<br/><span className="text-xs text-gray-500">(Section U inversé 7x7cm)</span></td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">Moment de flexion (M)</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm font-bold text-gray-900">0,367</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">N.m</td>
+                    </tr>
+                    <tr className="bg-gray-50">
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">Moment d&apos;inertie semelle</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">3,73 . 10⁻¹¹</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">m⁴</td>
+                    </tr>
+                    <tr>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">Moment d&apos;inertie ailes</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">6,87 . 10⁻⁷</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">m⁴</td>
+                    </tr>
+                    <tr className="bg-gray-50">
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">Contrainte de flexion (σ)</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm font-bold text-yellow-600">18,7</td>
+                      <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-500">kPa</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
             </section>
 
@@ -131,10 +190,10 @@ export default function DonneesEtMesuresPage() {
             <section className="mb-8">
               <h2 className="text-2xl font-bold text-gray-900 mb-6">Conclusion</h2>
               <div className="bg-gray-50 p-6 rounded-lg">
-                <ul className="space-y-2 text-gray-700">
-                  <li>• Le moment de flexion est 0,367 Nm</li>
-                  <li>• La contrainte générée est ~18,7 kPa, soit très en dessous de la limite du carton</li>
-                  <li>• La poutre en U inversé est mécaniquement très sûre pour cette charge</li>
+                <ul className="list-disc list-inside space-y-2 text-gray-700">
+                  <li>Le moment de flexion est 0,367 Nm</li>
+                  <li>La contrainte générée est ~18,7 kPa, soit très en dessous de la limite du carton</li>
+                  <li>La poutre en U inversé est mécaniquement très sûre pour cette charge</li>
                 </ul>
               </div>
             </section>
