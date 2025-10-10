@@ -5,17 +5,17 @@ export default function BlogPage() {
   const articles = [
     {
       id: 'materiaux',
-      title: 'Matériaux à disposition pour la construction de la grue',
+      title: 'Matériaux à disposition pour la construction de Gaïa',
       excerpt: 'Inventaire et analyse du matériel disponible : cordes, pics, poulies et cartons.',
-      date: 'Vendredi 10 octobre 2025',
+      date: 'Mercredi 08 octobre 2025',
       category: 'Matériaux',
       available: true
     },
     {
       id: 'conception',
-      title: 'Conception de la grue',
-      excerpt: 'Étude de la conception et des plans de notre grue.',
-      date: 'Vendredi 10 octobre 2025',
+      title: 'Conception de Gaïa',
+      excerpt: 'Étude de la conception et des plans de notre grue Gaïa.',
+      date: 'Jeudi 09 octobre 2025',
       category: 'Conception',
       available: true
     },
@@ -23,14 +23,14 @@ export default function BlogPage() {
       id: 'calculs',
       title: 'Calculs de résistance et stabilité',
       excerpt: 'Calculs techniques pour assurer la sécurité et l\'efficacité.',
-      date: 'Vendredi 10 octobre 2025',
+      date: 'Jeudi 09 octobre 2025',
       category: 'Calculs',
       available: true
     },
     {
       id: 'assemblage',
-      title: 'Assemblage de la structure',
-      excerpt: 'Étapes de montage et assemblage de la grue.',
+      title: 'Assemblage de Gaïa',
+      excerpt: 'Étapes de montage et assemblage de notre grue Gaïa.',
       date: 'Vendredi 10 octobre 2025',
       category: 'Assemblage',
       available: true
@@ -45,8 +45,8 @@ export default function BlogPage() {
     },
     {
       id: 'bilan',
-      title: 'Bilan du projet',
-      excerpt: 'Retour d\'expérience et conclusions du projet.',
+      title: 'Bilan du projet Gaïa',
+      excerpt: 'Retour d\'expérience et conclusions du projet Gaïa.',
       date: 'Vendredi 10 octobre 2025',
       category: 'Bilan',
       available: true
@@ -59,10 +59,10 @@ export default function BlogPage() {
         {/* en-tête de la page */}
         <div className="text-center mb-16">
           <h1 className="text-4xl font-bold text-gray-900 mb-4">
-            Blog du Projet Séminaire d&apos;Intégration
+            Blog du Projet Gaïa
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Suivez l&apos;avancement de notre projet.
+            Suivez l&apos;avancement de notre projet Gaïa, grue à énergie humaine.
           </p>
         </div>
 

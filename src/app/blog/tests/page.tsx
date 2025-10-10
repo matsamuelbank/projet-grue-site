@@ -29,10 +29,10 @@ export default function TestsPage() {
               </span>
             </div>
             <h1 className="text-4xl font-bold text-gray-900 mb-4">
-              Tests et validation
+              Tests et validation de Gaïa
             </h1>
             <p className="text-xl text-gray-600">
-              Tests de fonctionnement et validation des performances
+              Tests de fonctionnement et validation des performances de notre grue
             </p>
           </header>
           
@@ -44,8 +44,8 @@ export default function TestsPage() {
             </div>
             <h2 className="text-2xl font-semibold text-gray-900 mb-4">Article en cours de rédaction</h2>
             <p className="text-gray-600 max-w-md mx-auto">
-              Cet article sur les tests et la validation sera bientôt disponible. 
-              Il présentera tous les tests effectués pour valider le fonctionnement de la grue.
+              Cet article sur les tests et la validation sera bientôt disponible.
+              Il présentera tous les tests effectués pour valider le fonctionnement de Gaïa.
             </p>
           </div>
         </article>

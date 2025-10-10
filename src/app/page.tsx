@@ -6,7 +6,7 @@ export default function Home() {
       <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start max-w-4xl">
         <div className="text-center sm:text-left">
           <h1 className="text-4xl font-bold mb-6 text-black">
-            Projet Grue - Séminaire d&apos;Intégration
+            Projet Gaïa - Séminaire d&apos;Intégration
           </h1>
           <p className="text-lg text-black mb-8 leading-relaxed text-justify">
             Dans le cadre du séminaire d&apos;intégration FISA ETU A3, nous concevons un engin de levage
@@ -18,8 +18,8 @@ export default function Home() {
         <div className="flex flex-col sm:flex-row gap-8 items-center">
           <div className="flex-1">
             <Image
-              src="/bigcarl-l.webp"
-              alt="Grue image de la grue construite"
+              src="/gaia-termine.png"
+              alt="Gaïa - Notre grue à énergie humaine"
               width={400}
               height={300}
               className="rounded-lg shadow-lg"

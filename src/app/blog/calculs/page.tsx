@@ -24,7 +24,7 @@ export default function CalculsPage() {
                 Calculs
               </span>
               <span className="text-gray-500 text-sm">
-                Publié le Vendredi 10 octobre 2025
+                Publié le Jeudi 09 octobre 2025
               </span>
             </div>
             <h1 className="text-3xl font-bold text-gray-900 mb-6 border-b-2 border-yellow-400 pb-2">Calculs pour la maquette (échelle 1:10)</h1>

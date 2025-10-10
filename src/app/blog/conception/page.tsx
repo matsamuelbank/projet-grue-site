@@ -25,14 +25,14 @@ export default function ConceptionPage() {
                 Conception
               </span>
               <span className="text-gray-500 text-sm">
-                Publié le Vendredi 10 octobre 2025
+                Publié le Jeudi 09 octobre 2025
               </span>
             </div>
             <h1 className="text-4xl font-bold text-gray-900 mb-4">
-              Conception de la grue
+              Conception de Gaïa
             </h1>
             <p className="text-xl text-gray-600">
-              Étude de la conception et des plans de notre grue
+              Étude de la conception et des plans de Gaïa, notre grue à énergie humaine
             </p>
           </header>
           
@@ -46,7 +46,7 @@ export default function ConceptionPage() {
             <div className="flex justify-center mb-8">
               <Image
                 src="/schema-cinematique.png"
-                alt="Grue image de la grue construite"
+                alt="Schéma cinématique de Gaïa"
                 width={400}
                 height={300}
                 className="rounded-lg shadow-lg"
@@ -54,7 +54,7 @@ export default function ConceptionPage() {
               />
             </div>
 
-            <h2 className="text-2xl font-bold text-gray-900 mb-6 mt-8">Choix du concept de grue</h2>
+            <h2 className="text-2xl font-bold text-gray-900 mb-6 mt-8">Choix du concept pour Gaïa</h2>
             <p className="text-gray-700 leading-relaxed mb-6 text-justify">
               Après plusieurs réflexions et esquisses, notre groupe a choisi de concevoir une grue portique à poulies multiples, actionnée manuellement par un système de manivelle.
               Ce choix s&apos;explique par plusieurs arguments à la fois techniques, ergonomiques et environnementaux :
@@ -72,7 +72,7 @@ export default function ConceptionPage() {
 
             <h3 className="text-xl font-semibold text-gray-900 mb-4 mt-6">Modularité et transportabilité :</h3>
             <p className="text-gray-700 leading-relaxed mb-6 text-justify">
-              La grue a été pensée comme un portique démontable, monté à partir de plaques de carton encastrées (pour la maquette) et d&apos;une structure facilement transportable sur le terrain. Cette modularité répond au besoin d&apos;intervention sur des terrains peu accessibles et simplifie le stockage et le montage.
+              Gaïa a été pensée comme un portique démontable, monté à partir de plaques de carton encastrées (pour la maquette) et d&apos;une structure facilement transportable sur le terrain. Cette modularité répond au besoin d&apos;intervention sur des terrains peu accessibles et simplifie le stockage et le montage.
             </p>
 
             <h3 className="text-xl font-semibold text-gray-900 mb-4 mt-6">Stabilité et mobilité combinées :</h3>

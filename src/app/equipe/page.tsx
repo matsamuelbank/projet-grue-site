@@ -6,39 +6,40 @@ export default function EquipePage() {
     {
       id: 1,
       name: "ABI CHAKRA JEAN-MARIO",
-      role: "Role :",
-      description: "description role",
+      role: "Role : Réalisation des calculs et assemblage",
+      description: "Calcul des données et montage de la grue",
       photo: "ABI-CHAKRA-JEAN-MARIO.png"
     },
     {
       id: 2,
       name: "KHADRAOUI ADIB",
-      role: "Role :",
-      description: "description role",
+      role: "Role : Réalisation des calculs et assemblage",
+      description: "Calcul des données et montage de la grue",
       photo: "KHADRAOUI-ADIB.png"
     },
     {
       id: 3,
       name: "LEBLOND CHARLOTTE",
-      role: "Role :",
-      description: "",
+      role: "Role : Conception de la grue et assemblage",
+      description: "Conception de la grue, maquetage et assemblage",
       photo: "LEBLOND-CHARLOTTE.png"
     },
     {
       id: 4,
       name: "BANKOUEZI SAMUEL",
-      role: "Role :",
-      description: "description role",
+      role: "Role : Supervision technique et coordination",
+      description: "Conception du blog et hébergement",
       photo: "img-inconnu.jpg"
     },
     {
       id: 5,
-      name: "MOHAMED MOKRANE ",
-      role: "Role",
-      description: "description role",
+      name: "MOHAMED MOKRANE",
+      role: "Role : Conception de la grue et assemblage",
+      description: "Conception de la grue, maquetage et assemblage",
       photo: "Mohamed-Mokrane.png"
     }
-  ]
+  ];
+  
 
   return (
     <div className="min-h-screen bg-gray-50 py-12">
@@ -46,7 +47,7 @@ export default function EquipePage() {
         {/* en-tête de la page */}
         <div className="text-center mb-16">
           <h1 className="text-4xl font-bold text-gray-900 mb-4">
-            Notre équipe pour le projet du séminaire d&apos;intégration
+            Notre équipe pour le projet Gaïa
           </h1>
         </div>
 
