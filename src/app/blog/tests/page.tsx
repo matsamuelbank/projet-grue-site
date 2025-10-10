@@ -36,17 +36,51 @@ export default function TestsPage() {
             </p>
           </header>
           
-          <div className="text-center py-16">
-            <div className="w-24 h-24 bg-gray-100 rounded-full flex items-center justify-center mx-auto mb-6">
-              <svg className="w-12 h-12 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-              </svg>
-            </div>
-            <h2 className="text-2xl font-semibold text-gray-900 mb-4">Article en cours de rédaction</h2>
-            <p className="text-gray-600 max-w-md mx-auto">
-              Cet article sur les tests et la validation sera bientôt disponible.
-              Il présentera tous les tests effectués pour valider le fonctionnement de Gaïa.
+          <div className="prose max-w-none">
+            <h2 className="text-2xl font-semibold text-gray-900 mb-6">Vidéo de démonstration</h2>
+            <p className="text-gray-600 mb-8">
+              Découvrez en vidéo les tests de fonctionnement et la validation des performances de notre grue Gaïa.
             </p>
+
+            
+            {/* Composant vidéo responsive */}
+            <div className="relative w-full mb-8">
+              <div className="aspect-video bg-gray-100 rounded-lg overflow-hidden shadow-lg">
+                <video
+                  className="w-full h-full object-cover"
+                  controls
+                  preload="metadata"
+                  poster="/gaia-termine.png"
+                >
+                  <source src="/video-du-test.mp4" type="video/quicktime" />
+                  <source src="/video-du-test.mp4" type="video/mp4" />
+                  Votre navigateur ne supporte pas la lecture de vidéos.
+                </video>
+              </div>
+            </div>
+
+            <div className="grid md:grid-cols-2 gap-8 mt-8">
+              <div className="bg-gray-50 p-6 rounded-lg">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Tests de charge</h3>
+                <p className="text-gray-600">
+                  Validation de la capacité de levage.
+                </p>
+              </div>
+              
+              <div className="bg-gray-50 p-6 rounded-lg">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Tests de stabilité</h3>
+                <p className="text-gray-600">
+                  Vérification de la stabilité de la structure lors des mouvements de charge.
+                </p>
+              </div>
+              
+              <div className="bg-gray-50 p-6 rounded-lg">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Tests d'endurance</h3>
+                <p className="text-gray-600">
+                  Évaluation de la résistance de la grue lors d'utilisations prolongées.
+                </p>
+              </div>
+            </div>
           </div>
         </article>
       </div>
