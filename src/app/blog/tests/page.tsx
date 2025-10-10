@@ -75,9 +75,9 @@ export default function TestsPage() {
               </div>
               
               <div className="bg-gray-50 p-6 rounded-lg">
-                <h3 className="text-lg font-semibold text-gray-900 mb-3">Tests d'endurance</h3>
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Tests d&apos;endurance</h3>
                 <p className="text-gray-600">
-                  Évaluation de la résistance de la grue lors d'utilisations prolongées.
+                  Évaluation de la résistance de la grue lors d&apos;utilisations prolongées.
                 </p>
               </div>
             </div>
