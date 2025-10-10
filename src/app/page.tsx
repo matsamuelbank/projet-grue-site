@@ -8,7 +8,7 @@ export default function Home() {
           <h1 className="text-4xl font-bold mb-6 text-black">
             Projet Grue - Séminaire d&apos;Intégration
           </h1>
-          <p className="text-lg text-black mb-8 leading-relaxed">
+          <p className="text-lg text-black mb-8 leading-relaxed text-justify">
             Dans le cadre du séminaire d&apos;intégration FISA ETU A3, nous concevons un engin de levage
             fonctionnant à l&apos;énergie humaine. L&apos;objectif est de créer une solution écologique capable
             de lever 300 kg à 4 mètres de hauteur, répondant aux enjeux environnementaux actuels.
@@ -30,7 +30,7 @@ export default function Home() {
             <h2 className="text-2xl font-semibold mb-4 text-black">
               Innovation & Écologie
             </h2>
-            <p className="text-black mb-6">
+            <p className="text-black mb-6 text-justify">
               Ce projet allie ingénierie mécanique et conscience environnementale pour
               développer des solutions de levage durables et accessibles.
             </p>

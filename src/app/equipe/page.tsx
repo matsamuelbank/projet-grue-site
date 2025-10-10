@@ -6,28 +6,28 @@ export default function EquipePage() {
     {
       id: 1,
       name: "ABI CHAKRA JEAN-MARIO",
-      role: "Role",
+      role: "Role :",
       description: "description role",
       photo: "ABI-CHAKRA-JEAN-MARIO.png"
     },
     {
       id: 2,
       name: "KHADRAOUI ADIB",
-      role: "Role",
+      role: "Role :",
       description: "description role",
       photo: "KHADRAOUI-ADIB.png"
     },
     {
       id: 3,
       name: "LEBLOND CHARLOTTE",
-      role: "Role : Gestionaire et développeur du site",
-      description: "Mise en place de la gestion du temps et des ressource et développement du site",
+      role: "Role :",
+      description: "",
       photo: "LEBLOND-CHARLOTTE.png"
     },
     {
       id: 4,
       name: "BANKOUEZI SAMUEL",
-      role: "Role",
+      role: "Role :",
       description: "description role",
       photo: "img-inconnu.jpg"
     },
