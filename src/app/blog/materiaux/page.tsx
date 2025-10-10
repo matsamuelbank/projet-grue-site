@@ -30,13 +30,13 @@ export default function MateriauxPage() {
             <h1 className="text-4xl font-bold text-gray-900 mb-4">
               Matériaux à disposition pour la construction de la grue
             </h1>
-            <p className="text-xl text-gray-600">
+            <p className="text-xl text-gray-600 text-justify">
               Inventaire et analyse du matériel disponible pour notre projet de construction
             </p>
           </header>
           
           <div className="prose max-w-none">
-            <p className="text-lg text-gray-700 mb-6">
+            <p className="text-lg text-gray-700 mb-6 text-justify">
               Dans le cadre de notre projet de construction d&apos;une grue, nous avons fait l&apos;inventaire 
               du matériel mis à notre disposition. Cette étape est cruciale pour la conception et 
               la planification de notre structure.
@@ -72,7 +72,7 @@ export default function MateriauxPage() {
                 <div className="flex items-center p-4 bg-white rounded-lg shadow-sm">
                   <div>
                     <h3 className="font-semibold text-gray-900">Cartons</h3>
-                    <p className="text-gray-600">2 feuilles carton pour la structure</p>
+                    <p className="text-gray-600">2  cartons (113 x 75 cm ) pour la structure</p>
                   </div>
                 </div>
               </div>
@@ -82,7 +82,7 @@ export default function MateriauxPage() {
               Analyse des matériaux
             </h2>
             
-            <p className="text-gray-700 mb-6">
+            <p className="text-gray-700 mb-6 text-justify">
               Ces matériaux nous offrent plusieurs possibilités pour la conception de notre grue. 
               Chaque élément a un rôle spécifique dans la structure finale :
             </p>
@@ -90,7 +90,7 @@ export default function MateriauxPage() {
             <div className="space-y-6 mb-8">
               <div className="border-l-4 border-yellow-400 pl-6">
                 <h3 className="font-semibold text-gray-900 mb-2">Corde de 6 mètres</h3>
-                <p className="text-gray-700">
+                <p className="text-gray-700 text-justify">
                   La corde servira principalement pour le système de levage.
                 </p>
               </div>
@@ -103,7 +103,7 @@ export default function MateriauxPage() {
               
               <div className="border-l-4 border-yellow-400 pl-6">
                 <h3 className="font-semibold text-gray-900 mb-2">5 poulies</h3>
-                <p className="text-gray-700">
+                <p className="text-gray-700 text-justify">
                   Ici, nos 5 poulies nous permettront de créer un système de démultiplication efficace pour réduire l&apos;effort 
                   de levage.
                 </p>
@@ -111,7 +111,7 @@ export default function MateriauxPage() {
               
               <div className="border-l-4 border-black pl-6">
                 <h3 className="font-semibold text-gray-900 mb-2">2 cartons</h3>
-                <p className="text-gray-700">
+                <p className="text-gray-700 text-justify">
                   Les deux cartons sont utilisés pour construire la grue.
                 </p>
               </div>
