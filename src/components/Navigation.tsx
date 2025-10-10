@@ -3,7 +3,6 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 
-// navbar avec mise en place de la navigation fes différentes sections
 export default function Navigation() {
   const pathname = usePathname()
 
@@ -20,7 +19,6 @@ export default function Navigation() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-16">
           <div className="flex items-center">
-            {/* nom du projet */}
             <Link href="/" className="flex-shrink-0 flex items-center">
               <h1 className="text-xl font-bold text-black">
                 Projet Séminaire d&apos;Intégration
@@ -28,7 +26,6 @@ export default function Navigation() {
             </Link>
           </div>
 
-          {/* menu de navigation */}
           <div className="hidden md:flex items-center space-x-8">
             {navItems.map((item) => (
               <Link

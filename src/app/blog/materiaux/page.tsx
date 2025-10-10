@@ -16,7 +16,6 @@ export default function MateriauxPage() {
           </Link>
         </div>
 
-        {/* article sur les matériaux */}
         <article className="bg-white rounded-lg shadow-lg p-8">
           <header className="mb-8">
             <div className="flex items-center justify-between mb-4">
@@ -72,7 +71,7 @@ export default function MateriauxPage() {
                 <div className="flex items-center p-4 bg-white rounded-lg shadow-sm">
                   <div>
                     <h3 className="font-semibold text-gray-900">Cartons</h3>
-                    <p className="text-gray-600">2  cartons (113 x 75 cm ) pour la structure</p>
+                    <p className="text-gray-600">2 cartons (113 x 75 cm) pour la structure</p>
                   </div>
                 </div>
               </div>
@@ -98,13 +97,14 @@ export default function MateriauxPage() {
               <div className="border-l-4 border-black pl-6">
                 <h3 className="font-semibold text-gray-900 mb-2">20 pics</h3>
                 <p className="text-gray-700">
+                  Les pics serviront d&apos;axes et de points de fixation.
                 </p>
               </div>
               
               <div className="border-l-4 border-yellow-400 pl-6">
                 <h3 className="font-semibold text-gray-900 mb-2">5 poulies</h3>
                 <p className="text-gray-700 text-justify">
-                  Ici, nos 5 poulies nous permettront de créer un système de démultiplication efficace pour réduire l&apos;effort 
+                  Nos 5 poulies nous permettront de créer un système de démultiplication efficace pour réduire l&apos;effort 
                   de levage.
                 </p>
               </div>
