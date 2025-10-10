@@ -1,7 +1,6 @@
 import Link from 'next/link';
 
 export default function BlogPage() {
-  // liste des articles du blog
   const articles = [
     {
       id: 'materiaux',
@@ -56,7 +55,6 @@ export default function BlogPage() {
   return (
     <div className="min-h-screen bg-gray-50 py-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* en-tête de la page */}
         <div className="text-center mb-16">
           <h1 className="text-4xl font-bold text-gray-900 mb-4">
             Blog du Projet Gaïa
@@ -66,7 +64,6 @@ export default function BlogPage() {
           </p>
         </div>
 
-        {/* liste des articles */}
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {articles.map((article) => (
             <article key={article.id} className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 flex flex-col">
