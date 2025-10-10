@@ -190,13 +190,6 @@ export default function AssemblagePage() {
                   Les 5 poulies sont positionnées selon notre schéma de mouflage optimisé. Les pics à brochette servent d&apos;axes de rotation, démontrant qu&apos;efficacité rime avec simplicité.
                 </p>
               </div>
-              
-              <div className="border-l-4 border-yellow-400 pl-6">
-                <h3 className="font-semibold text-gray-900 mb-2">Mise en place de la manivelle</h3>
-                <p className="text-gray-700 text-justify">
-                  La manivelle d&apos;actionnement est fixée sur l&apos;axe principal. Ce système transforme l&apos;effort linéaire en mouvement rotatif, améliorant considérablement l&apos;ergonomie d&apos;utilisation.
-                </p>
-              </div>
             </div>
 
             <h2 className="text-2xl font-bold text-gray-900 mb-6 mt-8">Gaïa assemblée</h2>

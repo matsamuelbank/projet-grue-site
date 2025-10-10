@@ -3,6 +3,8 @@ import "./globals.css";
 import Navigation from "@/components/Navigation";
 import Image from 'next/image'
 import LogoOneCESI from '../../public/LogoOneCESI.jpg';
+import { GoogleAnalytics } from '@next/third-parties/google'
+
 
 // Configuration de la police Geist Sans
 // Cette police sera utilisée pour le texte principal du site
@@ -37,6 +39,7 @@ export default function RootLayout({
             <p> &copy; {new Date().getFullYear()} CESI - Séminaire d&apos;Intégration FISA ETU A3 - Projet Grue groupe 1 Tous droits réservés</p>
           </div>
         </footer>
+        <GoogleAnalytics gaId="G-7V9XB98SE0" />
       </body>
     </html>
   );
