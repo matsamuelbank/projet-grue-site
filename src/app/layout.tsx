@@ -4,6 +4,7 @@ import Navigation from "@/components/Navigation";
 import Image from 'next/image'
 import LogoOneCESI from '../../public/LogoOneCESI.jpg';
 import { GoogleAnalytics } from '@next/third-parties/google'
+import Script from 'next/script'
 
 
 // Configuration de la police Geist Sans
@@ -21,6 +22,18 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr">
+      <head>
+        
+        <Script
+          type="text/javascript"
+          src="https://cdn.consentmanager.net/delivery/autoblocking/be1e3468b25cf.js"
+          data-cmp-ab="1"
+          data-cmp-host="b.delivery.consentmanager.net"
+          data-cmp-cdn="cdn.consentmanager.net"
+          data-cmp-codesrc="16"
+          strategy="beforeInteractive"
+        />
+      </head>
       <body
         className={`${geistSans.variable} antialiased bg-white`}
       >
